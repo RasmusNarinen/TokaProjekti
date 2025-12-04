@@ -10,13 +10,31 @@
             <div class="bg-white overflow-hidden shadow-xl sm:rounded-lg">
 
                 <h2>Järjestelmässä olevat todo merkinnät</h2>
-                <a href="{{ route('todo.create') }}" class="btn btn-primary mb-3"> Uusi todo</a>
+                <a href="{{ route('todo.create') }}" class="bg-red-500 p-2 rounded m-2"> Uusi todo</a>
                 
-                <table class="table table-bordered">
+                <table class="bg-gray-200 m-2">
                     <thead>
-                        <tr>
-                            <td>Komennot</td>
-                            <td>nimi</td>
+                        <tr class="border-2 border-red-600">
+
+                            <td>
+                                Komennot
+                            </td>
+                            <td class="pr-5 pl-5">
+                                Nimi
+                            </td>
+
+                            <td class="pr-5 pl-5">
+                                Status
+                            </td>
+                            
+                            <td class="pr-5 pl-5">
+                                Määräpäivä
+                            </td>
+                            
+                            <td class="pr-5 pl-5">
+                                Kiireellisyys
+                            </td>
+
                         </tr>
                     </thead>
                     <tbody>
@@ -36,9 +54,20 @@
                                 </form>
 
                             </td>
-                            <td>
+                            <td class="pr-5 pl-5">
                                 {{ $todo->nimi }}
+                            </td>
 
+                            <td class="pr-5 pl-5">
+                                    {{ $todo->status }}
+                            </td>
+                            
+                            <td class="pr-5 pl-5">
+                                    {{ $todo->date }}
+                            </td>
+                            
+                            <td class="pr-5 pl-5">
+                                    {{ $todo->urgency }}
                             </td>
                         </tr>
                         @endforeach

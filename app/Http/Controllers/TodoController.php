@@ -33,8 +33,12 @@ class TodoController extends Controller
     {
         $request->validate([
             'nimi' => 'required|string|max:10',
+             'desc' => 'nullable|string|max:500',
+             'status' => 'required|in:idea,toteutetaan,aloitettu,tehty50,tehty70,valmis,hylky,seuraava',
+             'date' => 'required',
+            'urgency' => 'required',
+
         ]);
-        
         todo::create($request->all());
         return redirect()->route('todo.index')->with('success', 'Lisäys onnistui');
 

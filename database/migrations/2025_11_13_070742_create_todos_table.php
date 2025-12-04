@@ -14,6 +14,19 @@ return new class extends Migration
         Schema::create('todos', function (Blueprint $table) {
             $table->id();
             $table->string('nimi');
+            $table->text('desc')->nullable();
+            $table->enum('status',[
+                'idea',
+                'toteutetaan',
+                'aloitettu',
+                'tehty50',
+                'tehty70',
+                'valmis',
+                'hylataan',
+                'seuraava'
+            ])->default('idea');
+            $table->date('date')->nullable();
+            $table->text('urgency')->nullable();
             $table->timestamps();
         });
     }

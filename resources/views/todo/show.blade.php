@@ -9,13 +9,24 @@
             <div class="bg-white overflow-hidden shadow-xl sm:rounded-lg">
                 
                 <div class="md:flex md:items-center mb-6">
-                     <div class="md:w-1/3">
+                    <div class="md:w-1/3">
                         <x-label for="nimi" value="{{ __('Nimi') }}" />
                     </div>
                         <div class="md:w-1/3">
                             {{ $todo->nimi }}
-                    </div>
+                        </div>
                 </div>
+
+                <div class="md:flex md:items-center mb-6">
+                    <div class="md:w-1/3">
+                        <x-label for="nimi" value="{{ __('Tehtävän kuvaus') }}" />
+                    </div>
+                        <div class="md:w-1/3">
+                            {{ $todo->desc }}
+                        </div>
+                </div>
+
+                <button type="button" onclick="history.back()" class="bg-red-500 p-2 rounded m-2"> Takaisin </button>
 
             </div>
         </div>
