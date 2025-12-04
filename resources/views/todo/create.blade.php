@@ -73,7 +73,7 @@
 
                         </div>
                         <div class="md:w-1/3">
-                            <button type="submit" class="btn btn-success">Lisää uusi todo</button>
+                            <button type="submit" class="bg-red-500 p-2 rounded">Lisää uusi todo</button>
                         </div>
                     </div>
                 
