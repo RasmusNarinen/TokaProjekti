@@ -75,7 +75,8 @@
 
                         </div>
                         <div class="md:w-1/3">
-                            <button type="submit" class="bg-red-500 p-2 rounded">Päivitä</button>
+                            <button type="submit" class="bg-transparent hover:bg-indigo-400 text-indigo-500 font-semibold hover:text-white py-2 px-4 border border-indigo-400 hover:border-transparent rounded">Päivitä</button>
+                            <button type="button" onclick="history.back()" class="bg-transparent hover:bg-indigo-400 text-indigo-500 font-semibold hover:text-white py-2 px-4 border border-indigo-400 hover:border-transparent rounded"> Peruuta </button>
                         </div>
                     </div>
                 

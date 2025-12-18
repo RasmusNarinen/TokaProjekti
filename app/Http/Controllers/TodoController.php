@@ -32,7 +32,7 @@ class TodoController extends Controller
     public function store(Request $request)
     {
         $request->validate([
-            'nimi' => 'required|string|max:10',
+            'nimi' => 'required|string|max:50',
              'desc' => 'nullable|string|max:500',
              'status' => 'required|in:idea,toteutetaan,aloitettu,tehty50,tehty70,valmis,hylky,seuraava',
              'date' => 'required',

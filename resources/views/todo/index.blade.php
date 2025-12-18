@@ -63,14 +63,14 @@
                             </td>
 
                             <td class="pr-5 pl-5">
-                                {{ $tdo->status=="idea"?"Idea":""}}
-                                {{ $tdo->status=="toteutetaan"?"Toteutetaan":""}}
-                                {{ $tdo->status=="aloitettu"?"Aloitettu":""}}
-                                {{ $tdo->status=="tehty50"?"Tehty 50%":""}}
-                                {{ $tdo->status=="tehty70"?"Tehty 70%":""}}
-                                {{ $tdo->status=="valmis"?"Valmis":""}}
-                                {{ $tdo->status=="hylataan"?"Hylätään ehdotus":""}}
-                                {{ $tdo->status=="seuraava"?"Tehdään seuraavaan versioon":""}}
+                                {{ $tdo->status=="idea"?"Idea":"" }}
+                                {{ $tdo->status=="toteutetaan"?"Toteutetaan":"" }}
+                                {{ $tdo->status=="aloitettu"?"Aloitettu":"" }}
+                                {{ $tdo->status=="tehty50"?"Tehty 50%":"" }}
+                                {{ $tdo->status=="tehty70"?"Tehty 70%":"" }}
+                                {{ $tdo->status=="valmis"?"Valmis":"" }}
+                                {{ $tdo->status=="hylataan"?"Hylätään ehdotus":"" }}
+                                {{ $tdo->status=="seuraava"?"Tehdään seuraavaan versioon":"" }}
                             </td>
                             
                             <td class="pr-5 pl-5">
